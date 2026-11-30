@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------
+# No cohort data in this repository, on any branch. A branch is not
+# a privacy boundary: if the repo is made public, every branch and
+# the whole history become visible at once.
+# ---------------------------------------------------------------
+data/
+*_export.rds
+*_results.rds
+*.RData
+*.Rdata
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+src/*.o
+src/*.so
+src/*.dll
+..Rcheck/
+*.tar.gz
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*~
+.vscode/
