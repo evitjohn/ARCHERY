@@ -1,0 +1,136 @@
+---
+title: "ARCHERY quickstart"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{ARCHERY quickstart}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+```
+
+ARCHERY works in two stages: **evolutionary ordering** (population-level
+consensus on which events tend to happen before which), then **finding
+repeated trajectories** (clustering patients by whether they share the same
+per-patient evolutionary tree pattern). This vignette walks through both on
+a small synthetic cohort with a known ground truth, so you can see what
+"working correctly" looks like before pointing it at real data.
+
+## The input format
+
+ARCHERY takes two dataframes -- mutations and (optionally) copy-number
+events -- both with the same core columns: `patientID`, `variantID`,
+`cluster` (which subclone this event belongs to, from whatever clustering
+tool you used -- PyClone, DPClust, CONIPHER, or equivalent), `is.driver`,
+and `CCF` (per-sample cellular fraction, encoded `"SAMPLE1:0.52;SAMPLE2:0.91"`).
+
+## A synthetic cohort with a known answer
+
+We'll simulate 24 patients split into two groups that share the *same* four
+recurrent events (`GENE_A`, `GENE_B`, `ARM1_loss`, `ARM2_gain`) but acquire them
+in opposite order -- Group A gets `GENE_A`+`ARM1_loss` first, then
+`GENE_B`+`ARM2_gain`; Group B does the reverse. This is deliberately a
+*pure order* signal, not a difference in which events occur, since that's
+specifically what ARCHERY's trajectory clustering is designed to detect --
+it will not separate patients whose event *repertoire* differs but whose
+shared events are ordered the same way (see the note at the end).
+
+```{r simulate}
+library(archery)
+set.seed(20260818)
+
+make_patient <- function(pid, group) {
+  s1 <- paste0(pid, "_S1"); s2 <- paste0(pid, "_S2")
+  trunk_ccf <- paste0(s1, ":", round(runif(1, 0.85, 1.0), 2), ";",
+                       s2, ":", round(runif(1, 0.85, 1.0), 2))
+  sub_ccf   <- paste0(s1, ":", round(runif(1, 0.25, 0.55), 2), ";",
+                       s2, ":", round(runif(1, 0.25, 0.55), 2))
+  trunk_genes <- if (group == "A") c("GENE_A", "ARM1_loss") else c("GENE_B", "ARM2_gain")
+  sub_genes   <- if (group == "A") c("GENE_B", "ARM2_gain") else c("GENE_A", "ARM1_loss")
+  list(
+    mut = data.frame(patientID = pid, variantID = c(trunk_genes[1], sub_genes[1]),
+                      cluster = c("1", "2"), is.driver = TRUE, CCF = c(trunk_ccf, sub_ccf)),
+    cn  = data.frame(patientID = pid, variantID = c(trunk_genes[2], sub_genes[2]),
+                      cluster = c("1", "2"), is.driver = TRUE, CCF = c(trunk_ccf, sub_ccf))
+  )
+}
+
+pats   <- c(paste0("A", 1:12), paste0("B", 1:12))
+groups <- c(rep("A", 12), rep("B", 12))
+mutation_data <- do.call(rbind, Map(function(p, g) make_patient(p, g)$mut, pats, groups))
+cn_data       <- do.call(rbind, Map(function(p, g) make_patient(p, g)$cn,  pats, groups))
+```
+
+## Building the cohort
+
+```{r cohort}
+cohort <- archery_cohort(mutation_data, cn_data)
+cohort
+```
+
+## Stage 1: evolutionary ordering
+
+```{r ordering}
+ordering <- archery_order(cohort, n_mc = 4, restarts = 10, verbose = FALSE)
+ordering
+```
+
+Notice this likely selects G > 1 in at least some Monte Carlo draws --
+that's correct, not a failure. This synthetic cohort genuinely contains two
+conflicting orderings (Group A says GENE_A before GENE_B; Group B says the
+reverse), so there is no single population-wide consensus, and the model
+saying so is exactly the right answer. `restarts = 10` is the minimum
+verified during development to reliably reach the correct optimum for this
+kind of mixture fit -- don't lower it without understanding why (see
+`?archery_order`).
+
+## Stage 2: finding repeated trajectories
+
+```{r trajectories}
+traj <- archery_trajectories(cohort, min_recurrence = 4, verbose = FALSE)
+traj
+```
+
+The robustness check (refitting from a random initialization) should show
+all or nearly all patients converging to the same tree either way -- that's
+your signal the fit is stable, not an optional nicety.
+
+## Clustering patients by trajectory
+
+```{r distance}
+resolver <- archery_pl_resolver(ordering)
+dist <- archery_order_distance(traj, pl_resolver = resolver)
+```
+
+```{r cluster, eval = requireNamespace("dynamicTreeCut", quietly = TRUE)}
+clusters <- archery_cluster(dist)
+clusters
+table(clusters$labels, groups)
+```
+
+With this synthetic data the two clusters should map exactly onto the two
+simulated groups (12/12 each) -- verified during development of this
+vignette. Real data will rarely be this clean; treat this as confirmation
+the pipeline works, not a realistic expectation for messy biology.
+
+## What actually distinguishes the clusters
+
+```{r summary, eval = requireNamespace("dynamicTreeCut", quietly = TRUE)}
+archery_cluster_summary(traj, clusters)
+```
+
+This should show `GENE_A -> GENE_B`-type trajectories characterizing one
+cluster and the reverse characterizing the other -- the actual ground truth
+we built in, recovered from the data rather than assumed.
+
+## A note on what this method does and doesn't detect
+
+If two patients have *different* recurrent events entirely (not just a
+different order of the same events), order-concordance distance has
+nothing to compare them on -- it measures agreement on shared events only,
+deliberately, so that patients aren't judged similar or different based on
+how many events they happen to have. If your question is really about
+event *repertoire* rather than *order*, this is the wrong tool; ARCHERY is
+specifically about evolutionary trajectory, not mutational burden.

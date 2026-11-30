@@ -1,0 +1,183 @@
+n=54 sep=0 rep=1 done (0 min elapsed)
+n=54 sep=0 rep=2 done (1 min elapsed)
+n=54 sep=0 rep=3 done (1 min elapsed)
+n=54 sep=0 rep=4 done (1 min elapsed)
+n=54 sep=0 rep=5 done (1 min elapsed)
+n=54 sep=0 rep=6 done (1 min elapsed)
+n=54 sep=0 rep=7 done (2 min elapsed)
+n=54 sep=0 rep=8 done (2 min elapsed)
+n=54 sep=0 rep=9 done (2 min elapsed)
+n=54 sep=0 rep=10 done (2 min elapsed)
+n=54 sep=0 rep=11 done (3 min elapsed)
+n=54 sep=0 rep=12 done (3 min elapsed)
+n=54 sep=0.25 rep=1 done (3 min elapsed)
+n=54 sep=0.25 rep=2 done (3 min elapsed)
+n=54 sep=0.25 rep=3 done (4 min elapsed)
+n=54 sep=0.25 rep=4 done (4 min elapsed)
+n=54 sep=0.25 rep=5 done (4 min elapsed)
+n=54 sep=0.25 rep=6 done (4 min elapsed)
+n=54 sep=0.25 rep=7 done (5 min elapsed)
+n=54 sep=0.25 rep=8 done (5 min elapsed)
+n=54 sep=0.25 rep=9 done (5 min elapsed)
+n=54 sep=0.25 rep=10 done (5 min elapsed)
+n=54 sep=0.25 rep=11 done (6 min elapsed)
+n=54 sep=0.25 rep=12 done (6 min elapsed)
+n=54 sep=0.5 rep=1 done (6 min elapsed)
+n=54 sep=0.5 rep=2 done (6 min elapsed)
+n=54 sep=0.5 rep=3 done (7 min elapsed)
+n=54 sep=0.5 rep=4 done (7 min elapsed)
+n=54 sep=0.5 rep=5 done (7 min elapsed)
+n=54 sep=0.5 rep=6 done (7 min elapsed)
+n=54 sep=0.5 rep=7 done (8 min elapsed)
+n=54 sep=0.5 rep=8 done (8 min elapsed)
+n=54 sep=0.5 rep=9 done (8 min elapsed)
+n=54 sep=0.5 rep=10 done (8 min elapsed)
+n=54 sep=0.5 rep=11 done (8 min elapsed)
+n=54 sep=0.5 rep=12 done (9 min elapsed)
+n=54 sep=0.75 rep=1 done (9 min elapsed)
+n=54 sep=0.75 rep=2 done (9 min elapsed)
+n=54 sep=0.75 rep=3 done (9 min elapsed)
+n=54 sep=0.75 rep=4 done (9 min elapsed)
+n=54 sep=0.75 rep=5 done (10 min elapsed)
+n=54 sep=0.75 rep=6 done (10 min elapsed)
+n=54 sep=0.75 rep=7 done (10 min elapsed)
+n=54 sep=0.75 rep=8 done (10 min elapsed)
+n=54 sep=0.75 rep=9 done (11 min elapsed)
+n=54 sep=0.75 rep=10 done (11 min elapsed)
+n=54 sep=0.75 rep=11 done (11 min elapsed)
+n=54 sep=0.75 rep=12 done (11 min elapsed)
+n=54 sep=1 rep=1 done (11 min elapsed)
+n=54 sep=1 rep=2 done (12 min elapsed)
+n=54 sep=1 rep=3 done (12 min elapsed)
+n=54 sep=1 rep=4 done (12 min elapsed)
+n=54 sep=1 rep=5 done (12 min elapsed)
+n=54 sep=1 rep=6 done (12 min elapsed)
+n=54 sep=1 rep=7 done (13 min elapsed)
+n=54 sep=1 rep=8 done (13 min elapsed)
+n=54 sep=1 rep=9 done (13 min elapsed)
+n=54 sep=1 rep=10 done (13 min elapsed)
+n=54 sep=1 rep=11 done (13 min elapsed)
+n=54 sep=1 rep=12 done (13 min elapsed)
+n=54 sep=1.5 rep=1 done (14 min elapsed)
+n=54 sep=1.5 rep=2 done (14 min elapsed)
+n=54 sep=1.5 rep=3 done (14 min elapsed)
+n=54 sep=1.5 rep=4 done (14 min elapsed)
+n=54 sep=1.5 rep=5 done (14 min elapsed)
+n=54 sep=1.5 rep=6 done (15 min elapsed)
+n=54 sep=1.5 rep=7 done (15 min elapsed)
+n=54 sep=1.5 rep=8 done (15 min elapsed)
+n=54 sep=1.5 rep=9 done (15 min elapsed)
+n=54 sep=1.5 rep=10 done (15 min elapsed)
+n=54 sep=1.5 rep=11 done (16 min elapsed)
+n=54 sep=1.5 rep=12 done (16 min elapsed)
+n=100 sep=0 rep=1 done (16 min elapsed)
+n=100 sep=0 rep=2 done (17 min elapsed)
+n=100 sep=0 rep=3 done (17 min elapsed)
+n=100 sep=0 rep=4 done (18 min elapsed)
+n=100 sep=0 rep=5 done (18 min elapsed)
+n=100 sep=0 rep=6 done (18 min elapsed)
+n=100 sep=0 rep=7 done (19 min elapsed)
+n=100 sep=0 rep=8 done (19 min elapsed)
+n=100 sep=0 rep=9 done (20 min elapsed)
+n=100 sep=0 rep=10 done (20 min elapsed)
+n=100 sep=0 rep=11 done (21 min elapsed)
+n=100 sep=0 rep=12 done (21 min elapsed)
+n=100 sep=0.25 rep=1 done (22 min elapsed)
+n=100 sep=0.25 rep=2 done (22 min elapsed)
+n=100 sep=0.25 rep=3 done (23 min elapsed)
+n=100 sep=0.25 rep=4 done (23 min elapsed)
+n=100 sep=0.25 rep=5 done (23 min elapsed)
+n=100 sep=0.25 rep=6 done (24 min elapsed)
+n=100 sep=0.25 rep=7 done (24 min elapsed)
+n=100 sep=0.25 rep=8 done (25 min elapsed)
+n=100 sep=0.25 rep=9 done (25 min elapsed)
+n=100 sep=0.25 rep=10 done (26 min elapsed)
+n=100 sep=0.25 rep=11 done (26 min elapsed)
+n=100 sep=0.25 rep=12 done (27 min elapsed)
+n=100 sep=0.5 rep=1 done (27 min elapsed)
+n=100 sep=0.5 rep=2 done (27 min elapsed)
+n=100 sep=0.5 rep=3 done (28 min elapsed)
+n=100 sep=0.5 rep=4 done (28 min elapsed)
+n=100 sep=0.5 rep=5 done (29 min elapsed)
+n=100 sep=0.5 rep=6 done (29 min elapsed)
+n=100 sep=0.5 rep=7 done (30 min elapsed)
+n=100 sep=0.5 rep=8 done (30 min elapsed)
+n=100 sep=0.5 rep=9 done (31 min elapsed)
+n=100 sep=0.5 rep=10 done (31 min elapsed)
+n=100 sep=0.5 rep=11 done (31 min elapsed)
+n=100 sep=0.5 rep=12 done (32 min elapsed)
+n=100 sep=0.75 rep=1 done (32 min elapsed)
+n=100 sep=0.75 rep=2 done (33 min elapsed)
+n=100 sep=0.75 rep=3 done (33 min elapsed)
+n=100 sep=0.75 rep=4 done (33 min elapsed)
+n=100 sep=0.75 rep=5 done (34 min elapsed)
+n=100 sep=0.75 rep=6 done (34 min elapsed)
+n=100 sep=0.75 rep=7 done (35 min elapsed)
+n=100 sep=0.75 rep=8 done (35 min elapsed)
+n=100 sep=0.75 rep=9 done (35 min elapsed)
+n=100 sep=0.75 rep=10 done (36 min elapsed)
+n=100 sep=0.75 rep=11 done (36 min elapsed)
+n=100 sep=0.75 rep=12 done (37 min elapsed)
+n=100 sep=1 rep=1 done (37 min elapsed)
+n=100 sep=1 rep=2 done (37 min elapsed)
+n=100 sep=1 rep=3 done (38 min elapsed)
+n=100 sep=1 rep=4 done (38 min elapsed)
+n=100 sep=1 rep=5 done (38 min elapsed)
+n=100 sep=1 rep=6 done (39 min elapsed)
+n=100 sep=1 rep=7 done (39 min elapsed)
+n=100 sep=1 rep=8 done (39 min elapsed)
+n=100 sep=1 rep=9 done (40 min elapsed)
+n=100 sep=1 rep=10 done (40 min elapsed)
+n=100 sep=1 rep=11 done (40 min elapsed)
+n=100 sep=1 rep=12 done (41 min elapsed)
+n=100 sep=1.5 rep=1 done (41 min elapsed)
+n=100 sep=1.5 rep=2 done (42 min elapsed)
+n=100 sep=1.5 rep=3 done (42 min elapsed)
+n=100 sep=1.5 rep=4 done (42 min elapsed)
+n=100 sep=1.5 rep=5 done (42 min elapsed)
+n=100 sep=1.5 rep=6 done (43 min elapsed)
+n=100 sep=1.5 rep=7 done (43 min elapsed)
+n=100 sep=1.5 rep=8 done (43 min elapsed)
+n=100 sep=1.5 rep=9 done (44 min elapsed)
+n=100 sep=1.5 rep=10 done (44 min elapsed)
+n=100 sep=1.5 rep=11 done (45 min elapsed)
+n=100 sep=1.5 rep=12 done (45 min elapsed)
+
+==== results ====
+       arm   n  sep reps detect  dBIC   ARI  tau tree_acc
+   archery  54 0.00   12  0.083 -41.4 0.000 0.76     0.96
+ archery_r  54 0.00   12  0.083 -39.8 0.000 0.79     0.96
+    oracle  54 0.00   12  0.083 -41.5 0.000 0.86     0.96
+   archery  54 0.25   12  0.000 -42.4 0.019 0.73     0.97
+ archery_r  54 0.25   12  0.000 -41.7 0.031 0.73     0.97
+    oracle  54 0.25   12  0.083 -41.6 0.049 0.84     0.97
+   archery  54 0.50   12  0.417 -38.0 0.107 0.65     0.97
+ archery_r  54 0.50   12  0.000 -39.1 0.173 0.69     0.97
+    oracle  54 0.50   12  0.583 -28.9 0.193 0.76     0.97
+   archery  54 0.75   12  0.667 -33.2 0.277 0.64     0.97
+ archery_r  54 0.75   12  0.167 -32.4 0.290 0.64     0.97
+    oracle  54 0.75   12  0.917 -13.7 0.274 0.72     0.97
+   archery  54 1.00   12  1.000 -25.5 0.395 0.58     0.97
+ archery_r  54 1.00   12  0.500 -25.7 0.323 0.60     0.97
+    oracle  54 1.00   12  1.000   6.9 0.418 0.75     0.97
+   archery  54 1.50   12  1.000 -13.7 0.450 0.51     0.98
+ archery_r  54 1.50   12  0.833  -9.2 0.400 0.53     0.98
+    oracle  54 1.50   12  1.000  20.3 0.516 0.67     0.98
+   archery 100 0.00   12  0.083 -45.0 0.000 0.82     0.96
+ archery_r 100 0.00   12  0.083 -53.6 0.000 0.83     0.96
+    oracle 100 0.00   12  0.083 -50.7 0.000 0.88     0.96
+   archery 100 0.25   12  0.000 -48.0 0.023 0.79     0.97
+ archery_r 100 0.25   12  0.167 -48.8 0.018 0.81     0.97
+    oracle 100 0.25   12  0.083 -50.3 0.018 0.88     0.97
+   archery 100 0.50   12  0.000 -41.2 0.152 0.75     0.96
+ archery_r 100 0.50   12  0.417 -43.9 0.181 0.76     0.96
+    oracle 100 0.50   12  0.917 -19.7 0.320 0.84     0.96
+   archery 100 0.75   12  0.833 -18.4 0.346 0.71     0.97
+ archery_r 100 0.75   12  1.000 -19.1 0.332 0.72     0.97
+    oracle 100 0.75   12  1.000  19.8 0.419 0.81     0.97
+   archery 100 1.00   12  0.833 -14.0 0.458 0.68     0.97
+ archery_r 100 1.00   12  1.000 -18.9 0.354 0.70     0.97
+    oracle 100 1.00   12  1.000  42.1 0.509 0.75     0.97
+   archery 100 1.50   12  1.000  16.5 0.521 0.60     0.97
+ archery_r 100 1.50   12  1.000  29.0 0.574 0.62     0.97
+    oracle 100 1.50   12  1.000  68.4 0.595 0.73     0.97

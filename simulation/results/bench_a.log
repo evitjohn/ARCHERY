@@ -1,0 +1,118 @@
+n=54 sep=0 rep=1 done (0 min elapsed)
+n=54 sep=0 rep=2 done (0 min elapsed)
+n=54 sep=0 rep=3 done (1 min elapsed)
+n=54 sep=0 rep=4 done (1 min elapsed)
+n=54 sep=0 rep=5 done (1 min elapsed)
+n=54 sep=0 rep=6 done (1 min elapsed)
+n=54 sep=0 rep=7 done (2 min elapsed)
+n=54 sep=0 rep=8 done (2 min elapsed)
+n=54 sep=0 rep=9 done (2 min elapsed)
+n=54 sep=0 rep=10 done (2 min elapsed)
+n=54 sep=2 rep=1 done (3 min elapsed)
+n=54 sep=2 rep=2 done (3 min elapsed)
+n=54 sep=2 rep=3 done (3 min elapsed)
+n=54 sep=2 rep=4 done (3 min elapsed)
+n=54 sep=2 rep=5 done (3 min elapsed)
+n=54 sep=2 rep=6 done (4 min elapsed)
+n=54 sep=2 rep=7 done (4 min elapsed)
+n=54 sep=2 rep=8 done (4 min elapsed)
+n=54 sep=2 rep=9 done (4 min elapsed)
+n=54 sep=2 rep=10 done (4 min elapsed)
+n=54 sep=4 rep=1 done (4 min elapsed)
+n=54 sep=4 rep=2 done (5 min elapsed)
+n=54 sep=4 rep=3 done (5 min elapsed)
+n=54 sep=4 rep=4 done (5 min elapsed)
+n=54 sep=4 rep=5 done (5 min elapsed)
+n=54 sep=4 rep=6 done (5 min elapsed)
+n=54 sep=4 rep=7 done (5 min elapsed)
+n=54 sep=4 rep=8 done (6 min elapsed)
+n=54 sep=4 rep=9 done (6 min elapsed)
+n=54 sep=4 rep=10 done (6 min elapsed)
+n=54 sep=6 rep=1 done (6 min elapsed)
+n=54 sep=6 rep=2 done (6 min elapsed)
+n=54 sep=6 rep=3 done (6 min elapsed)
+n=54 sep=6 rep=4 done (7 min elapsed)
+n=54 sep=6 rep=5 done (7 min elapsed)
+n=54 sep=6 rep=6 done (7 min elapsed)
+n=54 sep=6 rep=7 done (7 min elapsed)
+n=54 sep=6 rep=8 done (7 min elapsed)
+n=54 sep=6 rep=9 done (7 min elapsed)
+n=54 sep=6 rep=10 done (8 min elapsed)
+n=100 sep=0 rep=1 done (8 min elapsed)
+n=100 sep=0 rep=2 done (9 min elapsed)
+n=100 sep=0 rep=3 done (9 min elapsed)
+n=100 sep=0 rep=4 done (9 min elapsed)
+n=100 sep=0 rep=5 done (10 min elapsed)
+n=100 sep=0 rep=6 done (10 min elapsed)
+n=100 sep=0 rep=7 done (11 min elapsed)
+n=100 sep=0 rep=8 done (11 min elapsed)
+n=100 sep=0 rep=9 done (12 min elapsed)
+n=100 sep=0 rep=10 done (12 min elapsed)
+n=100 sep=2 rep=1 done (13 min elapsed)
+n=100 sep=2 rep=2 done (13 min elapsed)
+n=100 sep=2 rep=3 done (13 min elapsed)
+n=100 sep=2 rep=4 done (13 min elapsed)
+n=100 sep=2 rep=5 done (14 min elapsed)
+n=100 sep=2 rep=6 done (14 min elapsed)
+n=100 sep=2 rep=7 done (15 min elapsed)
+n=100 sep=2 rep=8 done (15 min elapsed)
+n=100 sep=2 rep=9 done (15 min elapsed)
+n=100 sep=2 rep=10 done (15 min elapsed)
+n=100 sep=4 rep=1 done (16 min elapsed)
+n=100 sep=4 rep=2 done (16 min elapsed)
+n=100 sep=4 rep=3 done (16 min elapsed)
+n=100 sep=4 rep=4 done (16 min elapsed)
+n=100 sep=4 rep=5 done (17 min elapsed)
+n=100 sep=4 rep=6 done (17 min elapsed)
+n=100 sep=4 rep=7 done (17 min elapsed)
+n=100 sep=4 rep=8 done (18 min elapsed)
+n=100 sep=4 rep=9 done (18 min elapsed)
+n=100 sep=4 rep=10 done (18 min elapsed)
+n=100 sep=6 rep=1 done (18 min elapsed)
+n=100 sep=6 rep=2 done (19 min elapsed)
+n=100 sep=6 rep=3 done (19 min elapsed)
+n=100 sep=6 rep=4 done (19 min elapsed)
+n=100 sep=6 rep=5 done (20 min elapsed)
+n=100 sep=6 rep=6 done (20 min elapsed)
+n=100 sep=6 rep=7 done (20 min elapsed)
+n=100 sep=6 rep=8 done (20 min elapsed)
+n=100 sep=6 rep=9 done (21 min elapsed)
+n=100 sep=6 rep=10 done (21 min elapsed)
+
+==== results ====
+       arm   n sep reps detect  dBIC  ARI  tau tree_acc
+   archery  54   0   10    0.1 -40.2 0.00 0.76     0.96
+ archery_r  54   0   10    0.1 -38.1 0.00 0.79     0.96
+    oracle  54   0   10    0.1 -40.8 0.00 0.86     0.96
+   archery  54   2   10    1.0  -3.4 0.55 0.43     0.96
+ archery_r  54   2   10    1.0   3.2 0.62 0.44     0.96
+    oracle  54   2   10    1.0  33.9 0.66 0.59     0.96
+   archery  54   4   10    1.0  31.7 0.64 0.24     0.97
+ archery_r  54   4   10    1.0  34.0 0.71 0.26     0.97
+    oracle  54   4   10    1.0  69.8 0.71 0.55     0.97
+   archery  54   6   10    1.0  40.0 0.72 0.21     0.97
+ archery_r  54   6   10    1.0  40.9 0.65 0.18     0.97
+    oracle  54   6   10    1.0  71.1 0.70 0.41     0.97
+   archery 100   0   10    0.1 -45.8 0.00 0.82     0.96
+ archery_r 100   0   10    0.1 -54.4 0.00 0.83     0.96
+    oracle 100   0   10    0.1 -50.1 0.00 0.88     0.96
+   archery 100   2   10    1.0  51.4 0.58 0.55     0.97
+ archery_r 100   2   10    1.0  45.6 0.59 0.53     0.97
+    oracle 100   2   10    1.0 104.0 0.59 0.66     0.97
+   archery 100   4   10    1.0 108.0 0.72 0.30     0.97
+ archery_r 100   4   10    1.0 120.8 0.71 0.29     0.97
+    oracle 100   4   10    1.0 188.6 0.77 0.55     0.97
+   archery 100   6   10    1.0 123.4 0.71 0.23     0.96
+ archery_r 100   6   10    1.0 127.5 0.71 0.26     0.96
+    oracle 100   6   10    1.0 184.6 0.73 0.47     0.96
+
+REVOLVER arm (clusters found, ARI vs truth):
+   n sep reps k_median k_range   ARI tree_top tree_after_TL
+  54   0   10     10.0    9-12 0.000    0.961         0.942
+ 100   0   10     15.5    9-17 0.000    0.963         0.939
+  54   2   10      9.0    8-11 0.166    0.961         0.949
+ 100   2   10     17.0   15-19 0.095    0.966         0.942
+  54   4   10      8.0    7-11 0.228    0.965         0.950
+ 100   4   10     15.5   13-18 0.121    0.971         0.942
+  54   6   10     10.0    7-11 0.177    0.967         0.951
+ 100   6   10     17.0   15-19 0.096    0.964         0.935

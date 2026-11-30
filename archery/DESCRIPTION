@@ -1,0 +1,26 @@
+Package: archery
+Title: Aggregating Repeated Cancer Heterogeneity via Evolutionary
+        Reconstruction analYsis
+Version: 0.1.0
+Authors@R: person("Evit", "John", email = "erjohn@mdanderson.org",
+           role = c("aut", "cre"))
+Description: ARCHERY infers evolutionary event ordering from multi-region tumor
+    sequencing data and identifies repeated evolutionary trajectories across
+    patients, extending REVOLVER-style transfer learning to combined SNV,
+    indel, and copy-number event alphabets. Two-stage design: (1) population-
+    level event ordering via a Plackett-Luce model on partial rankings, (2)
+    per-patient candidate tree generation and REVOLVER-style transfer learning
+    to identify and cluster repeated trajectories across a cohort, using the
+    Stage 1 ordering to resolve within-clone ties trees alone cannot.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Suggests: survival, dynamicTreeCut, testthat (>= 3.0.0), knitr,
+        rmarkdown
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+NeedsCompilation: no
+Packaged: 2026-09-27 13:40:17 UTC; root
+Author: Evit John [aut, cre]
+Maintainer: Evit John <erjohn@mdanderson.org>

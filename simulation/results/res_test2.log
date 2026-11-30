@@ -1,0 +1,19 @@
+............................................................
+Within-dataset SD of dBIC across tie-break draws (the variance a single draw carries):
+           0 0.5 0.75    1
+none     6.7 6.9  8.8 10.3
+oracle   6.8 7.0  9.7 10.3
+resolver 6.9 7.2  9.5 11.0
+
+Power (threshold = that arm's 95th pct at sep=0):
+none      power: 0:0.07 0.5:0.2 0.75:0.53 1:0.8 | ARI: 0:0 0.5:0.12 0.75:0.32 1:0.31
+resolver  power: 0:0.07 0.5:0.13 0.75:0.87 1:1 | ARI: 0:0 0.5:0.15 0.75:0.31 1:0.32
+oracle    power: 0:0.07 0.5:0.87 0.75:1 1:1 | ARI: 0:0 0.5:0.23 0.75:0.42 1:0.41
+
+Paired dBIC differences vs no resolution (mean, and sign test p):
+  resolver       sep=0.50: mean   -3.5  (better in 4/15, p=0.118)
+  resolver       sep=0.75: mean   +0.2  (better in 9/15, p=0.607)
+  resolver       sep=1.00: mean   +5.1  (better in 12/15, p=0.035)
+  oracle         sep=0.50: mean   +5.5  (better in 11/15, p=0.118)
+  oracle         sep=0.75: mean  +24.0  (better in 15/15, p=0.000)
+  oracle         sep=1.00: mean  +24.2  (better in 15/15, p=0.000)
